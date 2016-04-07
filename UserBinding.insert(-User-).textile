@@ -1,0 +1,18 @@
+<pre>
+<code>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+	xmlns:ws="http://schemas.clkio.com"
+	xmlns:user="http://schemas.clkio.com/user">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <ws:insertUserRequest>
+         <user:user>
+            <user:email>myemail@email.com</user:email>
+            <user:password>mypassword</user:password>
+            <user:locale>pt_br</user:locale>
+         </user:user>
+      </ws:insertUserRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+</code>
+</pre>
