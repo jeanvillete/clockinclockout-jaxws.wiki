@@ -1,0 +1,72 @@
+ProfileBinding.list()
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:listProfileRequest/>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+ProfileBinding.insert( Profile )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:insertProfileRequest>
+         <prof:profile>
+            <prof:description>a new one profile</prof:description>
+            <prof:hoursFormat>HH:mm:ss</prof:hoursFormat>
+            <prof:dateFormat>yyyy-MM-dd</prof:dateFormat>
+            <prof:expectedSunday>00:00:00</prof:expectedSunday>
+            <prof:expectedMonday>08:00:00</prof:expectedMonday>
+            <prof:expectedTuesday>08:00:00</prof:expectedTuesday>
+            <prof:expectedWednesday>08:00:00</prof:expectedWednesday>
+            <prof:expectedThursday>08:00:00</prof:expectedThursday>
+            <prof:expectedFriday>08:00:00</prof:expectedFriday>
+            <prof:expectedSaturday>00:00:00</prof:expectedSaturday>
+         </prof:profile>
+      </sch:insertProfileRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+ProfileBinding.update( Profile )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:updateProfileRequest>
+         <prof:profile>
+            <prof:id>50</prof:id>
+            <prof:description>profile updated</prof:description>
+            <prof:hoursFormat>H:m</prof:hoursFormat>
+            <prof:dateFormat>yyyy-MM-dd</prof:dateFormat>
+            <prof:expectedSunday>00:00</prof:expectedSunday>
+            <prof:expectedMonday>08:00</prof:expectedMonday>
+            <prof:expectedTuesday>08:00</prof:expectedTuesday>
+            <prof:expectedWednesday>08:00</prof:expectedWednesday>
+            <prof:expectedThursday>08:00</prof:expectedThursday>
+            <prof:expectedFriday>08:00</prof:expectedFriday>
+            <prof:expectedSaturday>00:00</prof:expectedSaturday>
+         </prof:profile>
+      </sch:updateProfileRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+ProfileBinding.delete( Profile )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:deleteProfileRequest>
+         <prof:profile>
+            <prof:id>50</prof:id>
+         </prof:profile>
+      </sch:deleteProfileRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
