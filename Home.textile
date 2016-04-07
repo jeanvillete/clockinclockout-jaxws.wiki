@@ -5,7 +5,7 @@ This wiki is intended to hold samples for all availables CLKIO WS services.
 1. "UserBinding":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/UserBinding
 2. "EmailBinding":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/EmailBinding
 3. "LoginBinding":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/LoginBinding
-4. ProfileBinding
+4. "ProfileBinding":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/ProfileBinding
 5. AdjustingBinding
 6. ManualEnteringReasonBinding
 7. TimeCardBinding
