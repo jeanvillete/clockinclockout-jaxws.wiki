@@ -12,3 +12,11 @@ LoginBinding.doLogin( User )
       </ws:doLoginRequest>
    </soapenv:Body>
 </soapenv:Envelope></pre></code>
+
+<pre><code><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">
+   <S:Body>
+      <ns13:loginResponse xmlns:ns13="http://schemas.clkio.com" xmlns:ns12="http://schemas.clkio.com/user" xmlns:ns11="http://schemas.clkio.com/resetpassword" xmlns:ns10="http://schemas.clkio.com/adjusting" xmlns:ns9="http://schemas.clkio.com/login" xmlns:ns8="http://schemas.clkio.com/email" xmlns:ns7="http://schemas.clkio.com/common" xmlns:ns6="http://schemas.clkio.com/day" xmlns:ns5="http://schemas.clkio.com/reason" xmlns:ns4="http://schemas.clkio.com/manualentering" xmlns:ns3="http://schemas.clkio.com/clockinclockout" xmlns:ns2="http://schemas.clkio.com/timecard" xmlns="http://schemas.clkio.com/profile">
+         <ns9:code>$2a$10$vtbWc3lv5cS/J2NyPC0FAeFGvjbEEfR8pFYC84MCv/uSxch94Iibi</ns9:code>
+      </ns13:loginResponse>
+   </S:Body>
+</S:Envelope></pre></code>
