@@ -1,0 +1,13 @@
+Welcome to the clockinclockout-jaxws wiki!
+
+This wiki is intended to hold samples for all availables CLKIO WS services.
+
+1. UserBinding
+2. EmailBinding
+3. LoginBinding
+4. ProfileBinding
+5. AdjustingBinding
+6. ManualEnteringReasonBinding
+7. TimeCardBinding
+8. ResetPasswordBinding
+
