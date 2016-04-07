@@ -1,0 +1,69 @@
+AdjustingBinding.list()
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:adj="http://schemas.clkio.com/adjusting" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:listAdjustingRequest>
+         <adj:profile>
+            <prof:id>49</prof:id>
+         </adj:profile>
+      </sch:listAdjustingRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+AdjustingBinding.insert( Adjusting )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:adj="http://schemas.clkio.com/adjusting" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:insertAdjustingRequest>
+         <adj:adjusting>
+            <adj:description>my another Adjusting</adj:description>
+            <adj:timeInterval>16:45</adj:timeInterval>
+            <adj:profile>
+               <prof:id>49</prof:id>
+            </adj:profile>
+         </adj:adjusting>
+      </sch:insertAdjustingRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+AdjustingBinding.update( Adjusting )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:adj="http://schemas.clkio.com/adjusting" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:updateAdjustingRequest>
+         <adj:adjusting>
+            <adj:id>18</adj:id>
+            <adj:description>This is my new Adjusting</adj:description>
+            <adj:timeInterval>-00:01</adj:timeInterval>
+            <adj:profile>
+               <prof:id>49</prof:id>
+            </adj:profile>
+         </adj:adjusting>
+      </sch:updateAdjustingRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+AdjustingBinding.delete( Profile )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:adj="http://schemas.clkio.com/adjusting" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:deleteAdjustingRequest>
+         <adj:adjusting>
+            <adj:id>18</adj:id>
+            <adj:profile>
+               <prof:id>49</prof:id>
+            </adj:profile>
+         </adj:adjusting>
+      </sch:deleteAdjustingRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
