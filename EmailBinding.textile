@@ -22,7 +22,6 @@ EmailBinding.insert( Email )
       <ws:insertEmailRequest>
          <ema:email>
             <ema:emailAddress>myemail@email.com</ema:emailAddress>
-            <ema:confirmationCode>?</ema:confirmationCode>
          </ema:email>
       </ws:insertEmailRequest>
    </soapenv:Body>
