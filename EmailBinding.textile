@@ -1,0 +1,71 @@
+EmailBinding.confirm( Email )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ws="http://schemas.clkio.com" xmlns:ema="http://schemas.clkio.com/email">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <ws:confirmEmailRequest>
+         <ema:email>
+            <ema:id>?</ema:id>
+            <ema:emailAddress>myemail@email.com</ema:emailAddress>
+            <ema:confirmationCode>$2a$10$FstmG15nLiQCvMFXE4YcLufRZCtmempK8J3Fw3966XwMzPAXmtVZG</ema:confirmationCode>
+         </ema:email>
+      </ws:confirmEmailRequest>
+   </soapenv:Body>
+</soapenv:Envelope></code></pre>
+
+***
+
+EmailBinding.insert( Email )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ws="http://schemas.clkio.com" xmlns:ema="http://schemas.clkio.com/email">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <ws:insertEmailRequest>
+         <ema:email>
+            <ema:emailAddress>myemail@email.com</ema:emailAddress>
+            <ema:confirmationCode>?</ema:confirmationCode>
+         </ema:email>
+      </ws:insertEmailRequest>
+   </soapenv:Body>
+</soapenv:Envelope></code></pre>
+
+***
+
+EmailBinding.list()
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ws="http://schemas.clkio.com">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <ws:listEmailRequest/>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+EmailBinding.delete( Email )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ws="http://schemas.clkio.com" xmlns:ema="http://schemas.clkio.com/email">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <ws:deleteEmailRequest>
+         <ema:email>
+            <ema:id>27</ema:id>
+         </ema:email>
+      </ws:deleteEmailRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+EmailBinding.setEmailAsPrimary( Email )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:ema="http://schemas.clkio.com/email">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:setEmailAsPrimaryRequest>
+         <ema:email>
+            <ema:id>28</ema:id>
+         </ema:email>
+      </sch:setEmailAsPrimaryRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
