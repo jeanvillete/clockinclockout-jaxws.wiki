@@ -78,6 +78,14 @@ TimeCardBinding.insertClockinClockout( Profile, ClockinClockout )
    </soapenv:Body>
 </soapenv:Envelope></pre></code>
 
+<pre><code><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">
+   <S:Body>
+      <ns13:response xmlns:ns13="http://schemas.clkio.com" xmlns:ns12="http://schemas.clkio.com/user" xmlns:ns11="http://schemas.clkio.com/resetpassword" xmlns:ns10="http://schemas.clkio.com/adjusting" xmlns:ns9="http://schemas.clkio.com/login" xmlns:ns8="http://schemas.clkio.com/email" xmlns:ns7="http://schemas.clkio.com/common" xmlns:ns6="http://schemas.clkio.com/day" xmlns:ns5="http://schemas.clkio.com/reason" xmlns:ns4="http://schemas.clkio.com/manualentering" xmlns:ns3="http://schemas.clkio.com/clockinclockout" xmlns:ns2="http://schemas.clkio.com/timecard" xmlns="http://schemas.clkio.com/profile">
+         <ns7:message>Service 'insertClockinClockout' executed successfully.</ns7:message>
+      </ns13:response>
+   </S:Body>
+</S:Envelope></pre></code>
+
 ***
 
 TimeCardBinding.updateClockinClockout( Profile, ClockinClockout )
@@ -200,6 +208,14 @@ TimeCardBinding.setNotes( Profile, LocalDate, Text)
    </soapenv:Body>
 </soapenv:Envelope></pre></code>
 
+<pre><code><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">
+   <S:Body>
+      <ns13:response xmlns:ns13="http://schemas.clkio.com" xmlns:ns12="http://schemas.clkio.com/user" xmlns:ns11="http://schemas.clkio.com/resetpassword" xmlns:ns10="http://schemas.clkio.com/adjusting" xmlns:ns9="http://schemas.clkio.com/login" xmlns:ns8="http://schemas.clkio.com/email" xmlns:ns7="http://schemas.clkio.com/common" xmlns:ns6="http://schemas.clkio.com/day" xmlns:ns5="http://schemas.clkio.com/reason" xmlns:ns4="http://schemas.clkio.com/manualentering" xmlns:ns3="http://schemas.clkio.com/clockinclockout" xmlns:ns2="http://schemas.clkio.com/timecard" xmlns="http://schemas.clkio.com/profile">
+         <ns7:message>Service 'setNotes' executed successfully.</ns7:message>
+      </ns13:response>
+   </S:Body>
+</S:Envelope></pre></code>
+
 ***
 
 TimeCardBinding.setExpectedHours( Profile, LocalDate, ExpectedHours )
@@ -216,3 +232,11 @@ TimeCardBinding.setExpectedHours( Profile, LocalDate, ExpectedHours )
       </sch:setExpectedHoursRequest>
    </soapenv:Body>
 </soapenv:Envelope></pre></code>
+
+<pre><code><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">
+   <S:Body>
+      <ns13:response xmlns:ns13="http://schemas.clkio.com" xmlns:ns12="http://schemas.clkio.com/user" xmlns:ns11="http://schemas.clkio.com/resetpassword" xmlns:ns10="http://schemas.clkio.com/adjusting" xmlns:ns9="http://schemas.clkio.com/login" xmlns:ns8="http://schemas.clkio.com/email" xmlns:ns7="http://schemas.clkio.com/common" xmlns:ns6="http://schemas.clkio.com/day" xmlns:ns5="http://schemas.clkio.com/reason" xmlns:ns4="http://schemas.clkio.com/manualentering" xmlns:ns3="http://schemas.clkio.com/clockinclockout" xmlns:ns2="http://schemas.clkio.com/timecard" xmlns="http://schemas.clkio.com/profile">
+         <ns7:message>Service 'setExpectedHours' executed successfully.</ns7:message>
+      </ns13:response>
+   </S:Body>
+</S:Envelope></pre></code>
