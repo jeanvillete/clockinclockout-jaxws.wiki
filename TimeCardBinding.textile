@@ -100,7 +100,7 @@ TimeCardBinding.updateClockinClockout( Profile, ClockinClockout )
 
 ***
 
-TimeCardBinding.deleteClockinClockout()
+TimeCardBinding.deleteClockinClockout( Profile, ClockinClockout )
 
 <pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:tim="http://schemas.clkio.com/timecard" xmlns:prof="http://schemas.clkio.com/profile" xmlns:cloc="http://schemas.clkio.com/clockinclockout">
    <soapenv:Header/>
