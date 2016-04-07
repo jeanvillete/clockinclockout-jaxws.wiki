@@ -5,8 +5,8 @@ LoginBinding.doLogin( User )
    <soapenv:Body>
       <ws:doLoginRequest>
          <log:user>
-            <user:email>jean.villete@gmail.com</user:email>
-            <user:password>jeanvillete</user:password>
+            <user:email>myemail@email.com</user:email>
+            <user:password>mypassword</user:password>
             <user:locale>pt_br</user:locale>
          </log:user>
       </ws:doLoginRequest>
