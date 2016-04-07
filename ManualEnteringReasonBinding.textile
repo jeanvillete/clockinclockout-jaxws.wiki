@@ -1,0 +1,67 @@
+ManualEnteringReasonBinding.list()
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:reas="http://schemas.clkio.com/reason" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:listManualEnteringReasonRequest>
+         <reas:profile>
+            <prof:id>49</prof:id>
+         </reas:profile>
+      </sch:listManualEnteringReasonRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+ManualEnteringReasonBinding.insert( Reason )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:reas="http://schemas.clkio.com/reason" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:insertManualEnteringReasonRequest>
+         <reas:reason>
+            <reas:reason>FÉRIAS</reas:reason>
+            <reas:profile>
+               <prof:id>49</prof:id>
+            </reas:profile>
+         </reas:reason>
+      </sch:insertManualEnteringReasonRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+ManualEnteringReasonBinding.update( Reason )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:reas="http://schemas.clkio.com/reason" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:updateManualEnteringReasonRequest>
+         <reas:reason>
+            <reas:id>44</reas:id>
+            <reas:reason>UPDATING</reas:reason>
+            <reas:profile>
+               <prof:id>49</prof:id>
+            </reas:profile>
+         </reas:reason>
+      </sch:updateManualEnteringReasonRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+ManualEnteringReasonBinding.delete( Reason )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:reas="http://schemas.clkio.com/reason" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:deleteManualEnteringReasonRequest>
+         <reas:reason>
+            <reas:id>44</reas:id>
+            <reas:profile>
+               <prof:id>49</prof:id>
+            </reas:profile>
+         </reas:reason>
+      </sch:deleteManualEnteringReasonRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
