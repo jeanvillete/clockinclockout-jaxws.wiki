@@ -5,7 +5,6 @@ EmailBinding.confirm( Email )
    <soapenv:Body>
       <ws:confirmEmailRequest>
          <ema:email>
-            <ema:id>?</ema:id>
             <ema:emailAddress>myemail@email.com</ema:emailAddress>
             <ema:confirmationCode>$2a$10$FstmG15nLiQCvMFXE4YcLufRZCtmempK8J3Fw3966XwMzPAXmtVZG</ema:confirmationCode>
          </ema:email>
