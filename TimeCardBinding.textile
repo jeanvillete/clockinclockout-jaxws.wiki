@@ -1,0 +1,218 @@
+TimeCardBinding.getTotalTime( Profile )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:tim="http://schemas.clkio.com/timecard" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:getTotalTimeRequest>
+         <tim:profile>
+            <prof:id>49</prof:id>
+         </tim:profile>
+      </sch:getTotalTimeRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+TimeCardBinding.getTotalTimeMonthly( Profile, YearMonth )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:tim="http://schemas.clkio.com/timecard" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:getTotalTimeMonthlyRequest>
+         <tim:profile>
+            <prof:id>49</prof:id>
+         </tim:profile>
+         <tim:month>2015-11</tim:month>
+      </sch:getTotalTimeMonthlyRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+TimeCardBinding.getTimeCard( Profile, YearMonth )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:tim="http://schemas.clkio.com/timecard" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:getTimeCardRequest>
+         <tim:profile>
+            <prof:id>49</prof:id>
+         </tim:profile>
+         <tim:month>2015-08</tim:month>
+      </sch:getTimeCardRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+TimeCardBinding.punchClock( Profile, Timestamp )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:tim="http://schemas.clkio.com/timecard" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:punchClockRequest>
+         <tim:profile>
+            <prof:id>49</prof:id>
+         </tim:profile>
+         <tim:timestamp>2016-04-0112:00</tim:timestamp>
+      </sch:punchClockRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+TimeCardBinding.insertClockinClockout( Profile, ClockinClockout )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:tim="http://schemas.clkio.com/timecard" xmlns:prof="http://schemas.clkio.com/profile" xmlns:cloc="http://schemas.clkio.com/clockinclockout">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:insertClockinClockoutRequest>
+         <tim:profile>
+            <prof:id>49</prof:id>
+         </tim:profile>
+         <tim:clockinclockout>
+            <cloc:clockin>2016-04-0108:00</cloc:clockin>
+            <cloc:clockout></cloc:clockout>
+         </tim:clockinclockout>
+      </sch:insertClockinClockoutRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+TimeCardBinding.updateClockinClockout( Profile, ClockinClockout )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:tim="http://schemas.clkio.com/timecard" xmlns:prof="http://schemas.clkio.com/profile" xmlns:cloc="http://schemas.clkio.com/clockinclockout">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:updateClockinClockoutRequest>
+         <tim:profile>
+            <prof:id>49</prof:id>
+         </tim:profile>
+         <tim:clockinclockout>
+            <cloc:id>389</cloc:id>
+            <cloc:clockin>2016-03-3109:12</cloc:clockin>
+            <cloc:clockout>2016-03-3111:51</cloc:clockout>
+         </tim:clockinclockout>
+      </sch:updateClockinClockoutRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+TimeCardBinding.deleteClockinClockout()
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:tim="http://schemas.clkio.com/timecard" xmlns:prof="http://schemas.clkio.com/profile" xmlns:cloc="http://schemas.clkio.com/clockinclockout">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:deleteClockinClockoutRequest>
+         <tim:profile>
+            <prof:id>49</prof:id>
+         </tim:profile>
+         <tim:clockinclockout>
+            <cloc:id>392</cloc:id>
+         </tim:clockinclockout>
+      </sch:deleteClockinClockoutRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+TimeCardBinding.insertManualEntering( Profile, ManualEntering )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:tim="http://schemas.clkio.com/timecard" xmlns:prof="http://schemas.clkio.com/profile" xmlns:man="http://schemas.clkio.com/manualentering" xmlns:reas="http://schemas.clkio.com/reason" xmlns:day="http://schemas.clkio.com/day">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:insertManualEnteringRequest>
+         <tim:profile>
+            <prof:id>49</prof:id>
+         </tim:profile>
+         <tim:manualEntering>
+            <man:timeInterval>08:00</man:timeInterval>
+            <man:reason>
+               <reas:id>57</reas:id>
+            </man:reason>
+            <man:day>
+               <day:date>2016-03-30</day:date>
+            </man:day>
+         </tim:manualEntering>
+      </sch:insertManualEnteringRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+TimeCardBinding.updateManualEntering( Profile, ManualEntering )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:tim="http://schemas.clkio.com/timecard" xmlns:prof="http://schemas.clkio.com/profile" xmlns:man="http://schemas.clkio.com/manualentering" xmlns:reas="http://schemas.clkio.com/reason" xmlns:day="http://schemas.clkio.com/day">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:updateManualEnteringRequest>
+         <tim:profile>
+            <prof:id>49</prof:id>
+         </tim:profile>
+         <tim:manualEntering>
+            <man:id>11</man:id>
+            <man:timeInterval>01:00</man:timeInterval>
+            <man:reason>
+               <reas:id>60</reas:id>
+            </man:reason>
+            <man:day>
+               <day:date>2016-03-30</day:date>
+            </man:day>
+         </tim:manualEntering>
+      </sch:updateManualEnteringRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+TimeCardBinding.deleteManualEntering( Profile, ManualEntering )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:tim="http://schemas.clkio.com/timecard" xmlns:prof="http://schemas.clkio.com/profile" xmlns:man="http://schemas.clkio.com/manualentering" xmlns:reas="http://schemas.clkio.com/reason">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:deleteManualEnteringRequest>
+         <tim:profile>
+            <prof:id>49</prof:id>
+         </tim:profile>
+         <tim:manualEntering>
+            <man:id>11</man:id>
+         </tim:manualEntering>
+      </sch:deleteManualEnteringRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+TimeCardBinding.setNotes( Profile, LocalDate, Text)
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:tim="http://schemas.clkio.com/timecard" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:setNotesRequest>
+         <tim:profile>
+            <prof:id>49</prof:id>
+         </tim:profile>
+         <tim:date>2016-04-03</tim:date>
+         <tim:text>My Notes Text</tim:text>
+      </sch:setNotesRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
+
+***
+
+TimeCardBinding.setExpectedHours( Profile, LocalDate, ExpectedHours )
+
+<pre><code><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schemas.clkio.com" xmlns:tim="http://schemas.clkio.com/timecard" xmlns:prof="http://schemas.clkio.com/profile">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <sch:setExpectedHoursRequest>
+         <tim:profile>
+            <prof:id>49</prof:id>
+         </tim:profile>
+         <tim:date>2016-04-02</tim:date>
+         <tim:expectedHours>02:00</tim:expectedHours>
+      </sch:setExpectedHoursRequest>
+   </soapenv:Body>
+</soapenv:Envelope></pre></code>
