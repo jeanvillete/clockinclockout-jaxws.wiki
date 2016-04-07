@@ -1,5 +1,6 @@
-<pre>
-<code>
+UserBinding.insert( User )
+
+<pre><code>
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
 	xmlns:ws="http://schemas.clkio.com"
 	xmlns:user="http://schemas.clkio.com/user">
@@ -14,5 +15,4 @@
       </ws:insertUserRequest>
    </soapenv:Body>
 </soapenv:Envelope>
-</code>
-</pre>
+</code></pre>
