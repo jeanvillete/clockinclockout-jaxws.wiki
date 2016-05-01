@@ -22,3 +22,7 @@ Sample for wsimporting and generating the proper stubs locally.
   * remote resource (ws.clkio.com)
 <pre><code>wsimport -keep -Xnocompile -s src -verbose -b xsd-custom-binding.xml -b wsdl-custom-binding.xml http://ws.clkio.com</code></pre>
     
+
+
+
+"Requirements_pt_BR [requisitos estão em português]":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/Requirements_pt_BR-%5Brequisitos-em-portugu%C3%AAs%5D
